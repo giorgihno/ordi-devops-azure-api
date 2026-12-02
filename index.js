@@ -20,6 +20,16 @@ app.get('/api/saludo/:nombre', (req, res) => {
   });
 });
 
+// Endpoint 3: informacion del proyecto
+app.get('/api/info', (req, res) => {
+  res.json({
+    alumno: 'Jorge Arauz',
+    materia: 'Infraestructura y Cómputo en la Nube',
+    proyecto: 'Despliegue automático con Docker y CI/CD en Azure',
+    version: '2.0'
+  });
+});
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);
 });
